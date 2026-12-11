@@ -1,108 +1,6 @@
 {
-"updated": "2026-12-09T19:04-05:00",
+"updated": "2026-12-10T21:36-05:00",
 "nights": [
-{
-"id": "3cf8179aa3",
-"title": "Batman Returns (1992)",
-"start": "2026-12-09",
-"allday": true,
-"venue": "DeBartolo Performing Arts Center",
-"room": "Browning Cinema GA",
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://performingarts.nd.edu/event/20160/batman-returns-1992",
-"source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
-"tags": [
-"film"
-]
-},
-{
-"id": "658726bfb7",
-"title": "And on Earth, Peace",
-"start": "2026-12-09",
-"allday": true,
-"venue": "DeBartolo Performing Arts Center",
-"room": "Leighton Concert Hall",
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://performingarts.nd.edu/event/20316/and-on-earth-peace",
-"source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
-"tags": []
-},
-{
-"id": "9a5df2616f",
-"title": "And on Earth, Peace—SMND Concordia and Vox Lumina, with Chamber Orchestra",
-"start": "2026-12-09T19:30:00-05:00",
-"allday": false,
-"venue": "University of Notre Dame",
-"room": null,
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://events.nd.edu/events/2026/12/09/concordia-vocal-ensemble-vox-lumina-concert/",
-"source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
-"tags": [
-"classical",
-"music"
-]
-},
-{
-"id": "0c31eee5bd",
-"title": "Film: Batman Returns (1992)",
-"start": "2026-12-09T19:30:00-05:00",
-"allday": false,
-"venue": "University of Notre Dame",
-"room": null,
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://events.nd.edu/events/2026/12/09/batman-returns-1992/",
-"source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
-"tags": [
-"film"
-]
-},
-{
-"id": "0f9bea77b6",
-"title": "Santa Claus (Santa Claus vs. The Devil) (1959)",
-"start": "2026-12-10",
-"allday": true,
-"venue": "DeBartolo Performing Arts Center",
-"room": "Browning Cinema GA",
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://performingarts.nd.edu/event/20110/santa-claus-santa-claus-vs-the-devil-1959",
-"source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
-"tags": [
-"holiday",
-"film"
-]
-},
-{
-"id": "a72235e920",
-"title": "The Harder They Come (1972)",
-"start": "2026-12-10",
-"allday": true,
-"venue": "DeBartolo Performing Arts Center",
-"room": "Browning Cinema GA",
-"town": "Notre Dame",
-"kind": "concerts",
-"campus": "University of Notre Dame",
-"url": "https://performingarts.nd.edu/event/20164/the-harder-they-come-1972",
-"source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
-"tags": [
-"film"
-]
-},
 {
 "id": "7173063a36",
 "title": "Study Break",
@@ -115,25 +13,8 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/10/study-break-1/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
-},
-{
-"id": "a52b06e40a",
-"title": "Santa’s Secret Reserve",
-"start": "2026-12-10T18:00:00-05:00",
-"allday": false,
-"venue": "Journeyman Distillery",
-"room": null,
-"town": "Three Oaks",
-"kind": "cocktails",
-"campus": null,
-"url": "https://www.journeyman.com/events/santas-secret-reserve-three-oaks-mi/",
-"source": "https://www.journeyman.com/events/",
-"read": "2026-12-09",
-"tags": [
-"holiday"
-]
 },
 {
 "id": "c7110eeb84",
@@ -147,7 +28,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/10/santa-claus-santa-claus-vs-the-devil-1959/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film",
 "holiday"
@@ -165,7 +46,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/10/the-harder-they-come-1972/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -182,7 +63,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20313/blood-beat-1982",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -199,10 +80,25 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "holiday"
 ]
+},
+{
+"id": "2f58d9b3b1",
+"title": "Premier Arts: Joseph and the Amazing Technicolor Dreamcoat",
+"start": "2026-12-11T19:30:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-2026-12-11/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "ad3195f88e",
@@ -216,7 +112,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/11/blood-beat-1982/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -233,7 +129,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19727/the-magic-flute-mozart",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -250,7 +146,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20254/the-nutcracker",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "dance",
 "holiday"
@@ -268,7 +164,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20330/edward-scissorhands-1990",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -285,7 +181,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/cirque-musica-holiday-wonderland-new-buffalo-michigan-12-12-2026/event/040064E8A92EB6FB",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "holiday"
@@ -303,7 +199,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/12/artful-storytime-30/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "family"
 ]
@@ -320,11 +216,28 @@
 "campus": null,
 "url": "https://morriscenter.org/event/southold-dance-theater-presents-the-nutcracker-4/2026-12-12/1/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre",
 "dance",
 "holiday"
+]
+},
+{
+"id": "884de20331",
+"title": "Premier Arts: Joseph and the Amazing Technicolor Dreamcoat - All Youth Production",
+"start": "2026-12-12T14:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-all-youth-production/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"family"
 ]
 },
 {
@@ -339,7 +252,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/12/art-on-the-aux-with-dj-pb-14/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -356,7 +269,7 @@
 "campus": "Goshen College",
 "url": "https://www.goshen.edu/events/performing-arts-series-the-steel-wheels/",
 "source": "https://www.goshen.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -371,7 +284,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19844/the-polar-express-2004",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -388,10 +301,25 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20333/the-store-1983",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
+},
+{
+"id": "e33f210a89",
+"title": "Grinch Brunch",
+"start": "2026-12-13",
+"allday": true,
+"venue": "Silver Harbor Brewing Company",
+"room": null,
+"town": "St. Joseph",
+"kind": "brewery",
+"campus": null,
+"url": "https://silverharborbrewing.com/event/grinch-brunch/",
+"source": "https://silverharborbrewing.com/events/",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "4cf53d0be6",
@@ -405,7 +333,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2026/12/13/the-polar-express-2004/",
 "source": "https://events.nd.edu/events/calendar/arts-and-entertainment/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -422,12 +350,27 @@
 "campus": null,
 "url": "https://morriscenter.org/event/southold-dance-theater-presents-the-nutcracker-4/2026-12-13/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre",
 "dance",
 "holiday"
 ]
+},
+{
+"id": "03bbfe8e3c",
+"title": "Premier Arts: Joseph and the Amazing Technicolor Dreamcoat",
+"start": "2026-12-13T14:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-2026-12-13/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "8f534445c2",
@@ -441,7 +384,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music",
@@ -460,7 +403,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "holiday"
@@ -478,7 +421,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20355/festival-of-congregational-song",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -493,10 +436,46 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "holiday"
+]
+},
+{
+"id": "8a53e6be71",
+"title": "Lunchtime Live with Celia Weiss – Kimball Organ Concert",
+"start": "2026-12-16T11:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/lunchtime-live-with-celia-weiss-kimball-organ-concert-2026/2026-12-16/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"classical",
+"music"
+]
+},
+{
+"id": "ec5707cb48",
+"title": "Behind the Curtain: A Guided Theatre Tour",
+"start": "2026-12-16T12:15:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/behind-the-curtain-a-guided-theatre-tour/2026-12-16/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"music",
+"theatre"
 ]
 },
 {
@@ -511,7 +490,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/the-prophecy-show-the-music-of-the-trans-siberian-orchestra/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -529,7 +508,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/everwise-presents-holiday-pops-with-the-south-bend-symphony/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music",
@@ -548,12 +527,75 @@
 "campus": null,
 "url": "https://morriscenter.org/event/everwise-presents-holiday-pops-with-the-south-bend-symphony-2/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music",
 "holiday"
 ]
+},
+{
+"id": "3c885c02c0",
+"title": "The Lerner Loves You: Miracle on 34th Street",
+"start": "2026-12-20T15:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/the-lerner-loves-you-miracle-on-34th-street/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "b19f74e669",
+"title": "Christmas Trivia Night",
+"start": "2026-12-22",
+"allday": true,
+"venue": "Silver Harbor Brewing Company",
+"room": null,
+"town": "St. Joseph",
+"kind": "brewery",
+"campus": null,
+"url": "https://silverharborbrewing.com/event/christmas-trivia-night/",
+"source": "https://silverharborbrewing.com/events/",
+"read": "2026-12-10",
+"tags": [
+"holiday",
+"trivia"
+]
+},
+{
+"id": "13ea02d3ed",
+"title": "Sunday Brunch",
+"start": "2026-12-27",
+"allday": true,
+"venue": "Silver Harbor Brewing Company",
+"room": null,
+"town": "St. Joseph",
+"kind": "brewery",
+"campus": null,
+"url": "https://silverharborbrewing.com/event/sunday-brunch/",
+"source": "https://silverharborbrewing.com/events/",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "2026c81b88",
+"title": "NYE Prix Fixe Dinner",
+"start": "2026-12-31T17:00:00-05:00",
+"allday": false,
+"venue": "Journeyman Distillery",
+"room": null,
+"town": "Three Oaks",
+"kind": "cocktails",
+"campus": null,
+"url": "https://www.journeyman.com/events/nye-prix-fixe-dinner-three-oaks-mi/",
+"source": "https://www.journeyman.com/events/",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "8ab06047e2",
@@ -567,7 +609,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19580/musician-voices-baroque-reflections",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -584,7 +626,22 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19649/turrell-oneal-and-the-ofc-experience",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "479e6fed4e",
+"title": "2027 C.O.E. Award Show",
+"start": "2027-01-16T19:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/2027-coe-award-show/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -599,7 +656,22 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/16/turrell-oneal-and-the-ofc-experience/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "6615f4abfe",
+"title": "Big Jam 2027: Talent Showcase - MLK Edition",
+"start": "2027-01-17T15:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/big-jam-2027-talent-showcase-mlk-edition/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -614,7 +686,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19651/actors-from-the-london-stage-presents-king-lear",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre"
 ]
@@ -631,7 +703,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/20/actors-from-the-london-stage-presents-king-lear/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre"
 ]
@@ -648,7 +720,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/umphreys-mcgee-fresh-cut/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -663,7 +735,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/21/actors-from-the-london-stage-presents-king-lear/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre"
 ]
@@ -680,7 +752,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/22/actors-from-the-london-stage-presents-king-lear/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre"
 ]
@@ -697,7 +769,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19729/la-fanciulla-del-west-puccini",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -714,7 +786,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19700/uzima-drum-and-dance-company",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "dance"
 ]
@@ -731,7 +803,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/23/fishchoff-chamber-music-academy-performance/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -749,7 +821,7 @@
 "campus": null,
 "url": "https://www.journeyman.com/events/burns-night-three-oaks-mi/",
 "source": "https://www.journeyman.com/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -764,7 +836,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/23/uzima-drum-and-dance-company/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "dance"
 ]
@@ -781,7 +853,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19657/thomas-ospital-concert-organist",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -799,7 +871,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -816,7 +888,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/24/thomas-ospital-concert-organist/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -834,7 +906,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "theatre"
@@ -852,7 +924,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19698/mike-mattison-trash-magic",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -867,7 +939,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/27/mike-mattison-trash-magic/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -884,7 +956,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20349/38th-annual-notre-dame-student-film-festival",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "film"
 ]
@@ -901,7 +973,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/that-arena-rock-show-new-buffalo-michigan-01-29-2027/event/0400655CA9648165",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -918,7 +990,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/brahms-symphony-no-4/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -936,7 +1008,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/19659/pacifica-quartet",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -954,11 +1026,26 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/01/31/pacifica-quartet/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
 ]
+},
+{
+"id": "d54d01b566",
+"title": "Friends of The Lerner presents: Catapult - Magic Shadows",
+"start": "2027-02-05T19:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/catapult-magic-shadows/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "362e3db629",
@@ -972,7 +1059,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/a-beautiful-noise-the-neil-diamond-musical/2027-02-05/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "theatre"
@@ -990,7 +1077,7 @@
 "campus": "University of Notre Dame",
 "url": "https://performingarts.nd.edu/event/20241/jonathan-mcreynolds",
 "source": "https://performingarts.nd.edu/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1005,7 +1092,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/eaglemania-the-worlds-greatest-eagles-tribute-new-buffalo-michigan-02-06-2027/event/0400655CAE6788B3",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1022,7 +1109,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/a-beautiful-noise-the-neil-diamond-musical/2027-02-06/1/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "theatre"
@@ -1040,7 +1127,7 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1472733",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -1058,7 +1145,7 @@
 "campus": null,
 "url": "https://morriscenter.org/event/cirque-alice/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1073,11 +1160,60 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1472743",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
 ]
+},
+{
+"id": "8181d3b3de",
+"title": "2027 Collegiate Jazz Festival",
+"start": "2027-02-12",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Leighton Concert Hall GA",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19936/2027-collegiate-jazz-festival",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": [
+"music"
+]
+},
+{
+"id": "df239d25fa",
+"title": "Carmen (Bizet)",
+"start": "2027-02-13",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Browning Cinema Reserved",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19731/carmen-bizet",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": [
+"film"
+]
+},
+{
+"id": "6fb29ab611",
+"title": "Terri Lyne Carrington: We Insist!",
+"start": "2027-02-13",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Leighton Concert Hall",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19663/terri-lyne-carrington-we-insist",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "015f633af1",
@@ -1091,7 +1227,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1106,7 +1242,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/chubby-checker-new-buffalo-michigan-02-13-2027/event/040065388D855946",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1121,7 +1257,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/02/13/the-met-opera-live-in-hd-carmen-bizet/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "theatre"
 ]
@@ -1138,7 +1274,40 @@
 "campus": null,
 "url": "https://morriscenter.org/event/hollywoods-greatest-scores/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "31c560f938",
+"title": "Elkhart County Symphony - Verdi Requiem",
+"start": "2027-02-14T16:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "Sauder Concert Hall, 1700 S Main St, Goshen, IN, 46526, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/elkhart-county-symphony-verdi-requiem/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"classical",
+"music"
+]
+},
+{
+"id": "c6cf58efb7",
+"title": "The Book of Will",
+"start": "2027-02-18",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Philbin Studio Theatre",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19972/the-book-of-will",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1153,8 +1322,25 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "2582cca8d5",
+"title": "Coppélia at The Lerner Theatre",
+"start": "2027-02-20T19:30:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/coppelia-at-the-lerner-theatre-2026/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"theatre"
+]
 },
 {
 "id": "076d116436",
@@ -1168,10 +1354,25 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1472746",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
+},
+{
+"id": "e8870e9b20",
+"title": "Awadagin Pratt, piano",
+"start": "2027-02-21",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "LaBar Recital Hall",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19667/awadagin-pratt-piano",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": []
 },
 {
 "id": "a401af9f9e",
@@ -1185,7 +1386,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1202,8 +1403,25 @@
 "campus": null,
 "url": "https://morriscenter.org/event/pictures-at-an-exhibition/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "7ce1cddc43",
+"title": "Hans Davidsson, organ",
+"start": "2027-02-28",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Reyes Organ and Choral Hall",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19671/hans-davidsson-organ",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": [
+"classical"
+]
 },
 {
 "id": "6fdea24083",
@@ -1217,7 +1435,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1234,7 +1452,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music",
 "theatre"
@@ -1252,7 +1470,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -1270,7 +1488,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1287,8 +1505,42 @@
 "campus": null,
 "url": "https://morriscenter.org/event/the-curious-life-of-edgar-allan-poe/",
 "source": "https://morriscenter.org/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "5fdddeb75e",
+"title": "Handel’s Messiah: From Passion to Resurrection",
+"start": "2027-03-07",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Leighton Concert Hall",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19581/handels-messiah-from-passion-to-resurrection",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": [
+"holiday"
+]
+},
+{
+"id": "2124155e93",
+"title": "Elkhart Municipal Band presents: E Pluribus Unum",
+"start": "2027-03-07T15:00:00-05:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/elkhart-municipal-band-presents-e-pluribus-unum/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"music"
+]
 },
 {
 "id": "b4be66a2d4",
@@ -1302,8 +1554,26 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
+"music"
+]
+},
+{
+"id": "92d5cb86f2",
+"title": "Symphony Ever After",
+"start": "2027-03-14",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Leighton Concert Hall",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19587/symphony-ever-after",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
+"tags": [
+"classical",
 "music"
 ]
 },
@@ -1319,7 +1589,60 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
+"tags": []
+},
+{
+"id": "88ab02e000",
+"title": "Elkhart County Symphony - Cinematic Symphony",
+"start": "2027-03-14T16:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/elkhart-county-symphony-cinematic-symphony/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"classical",
+"music",
+"film"
+]
+},
+{
+"id": "734f4baeee",
+"title": "South Bend Youth Symphony Orchestras presents: The Lord of the Rings - The Fellowship of the Ring",
+"start": "2027-03-17T19:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/south-bend-youth-symphony-orchestras-presents-lord-of-the-rings-symphony/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"classical",
+"music",
+"family"
+]
+},
+{
+"id": "17d5dc9932",
+"title": "Lying Flat 2.0",
+"start": "2027-03-18",
+"allday": true,
+"venue": "DeBartolo Performing Arts Center",
+"room": "Philbin Studio Theatre",
+"town": "Notre Dame",
+"kind": "concerts",
+"campus": "University of Notre Dame",
+"url": "https://performingarts.nd.edu/event/19983/lying-flat-20",
+"source": "https://performingarts.nd.edu/events/",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1334,7 +1657,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1349,7 +1672,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/skid-row-new-buffalo-michigan-03-20-2027/event/0400656592833D68",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1364,8 +1687,26 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "4308ce1269",
+"title": "Friends of The Lerner presents: Broadway's Rock Of Ages Band",
+"start": "2027-03-26T20:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/friends-of-the-lerner-presents-broadways-rock-of-ages-band/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"music",
+"theatre"
+]
 },
 {
 "id": "04f205810a",
@@ -1379,7 +1720,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -1397,7 +1738,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/jefferson-starship-and-john-waite-new-buffalo-michigan-03-27-2027/event/04006530987EEE65",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1412,7 +1753,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1429,7 +1770,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/gin-blossoms-new-buffalo-michigan-04-03-2027/event/04006581B09548F1",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1444,7 +1785,7 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1472749",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1461,7 +1802,7 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1480346",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1476,7 +1817,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -1494,8 +1835,25 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/magical-mystery-doors-new-buffalo-michigan-04-09-2027/event/0400656388502A0B",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "bfa7f184f6",
+"title": "Amber Autry: Happy Holler Tour",
+"start": "2027-04-09T19:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/amber-autry-happy-holler-tour/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"music"
+]
 },
 {
 "id": "4a27ed8df6",
@@ -1509,7 +1867,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1524,7 +1882,7 @@
 "campus": null,
 "url": "https://www.journeyman.com/events/spring-artisan-market-three-oaks-27/",
 "source": "https://www.journeyman.com/events/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1539,7 +1897,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1556,7 +1914,7 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
@@ -1573,9 +1931,26 @@
 "campus": "Andrews University",
 "url": "https://howard.andrews.edu/events/index.html",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
+"music"
+]
+},
+{
+"id": "835f5cb49f",
+"title": "Elkhart Municipal Band presents: Songs of Grace and Glory",
+"start": "2027-04-18T15:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/elkhart-municipal-band-presents-songs-of-grace-and-glory/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
 "music"
 ]
 },
@@ -1591,7 +1966,7 @@
 "campus": "Andrews University",
 "url": "https://www.tix.com/ticket-sales/howard/6714/event/1472750",
 "source": "https://howard.andrews.edu/events/index.html",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "classical",
 "music"
@@ -1609,7 +1984,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1624,8 +1999,25 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
+},
+{
+"id": "62c787e634",
+"title": "Friends of The Lerner presents: The Amy Winehouse Band",
+"start": "2027-04-28T19:30:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/the-amy-winehouse-band/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"music"
+]
 },
 {
 "id": "b94cdf573a",
@@ -1639,7 +2031,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1654,9 +2046,27 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "dance"
+]
+},
+{
+"id": "f8268db0b6",
+"title": "Elkhart County Symphony - Planetary Finale",
+"start": "2027-05-16T16:00:00-04:00",
+"allday": false,
+"venue": "The Lerner Theatre",
+"room": "The Lerner Theatre, 410 South Main Street, Elkhart, IN, 46516, United States",
+"town": "Elkhart",
+"kind": "concerts",
+"campus": null,
+"url": "https://thelerner.com/event/elkhart-county-symphony-planetary-finale/",
+"source": "https://thelerner.com/events/?ical=1",
+"read": "2026-12-10",
+"tags": [
+"classical",
+"music"
 ]
 },
 {
@@ -1671,7 +2081,7 @@
 "campus": "Western Michigan University",
 "url": "https://www.millerauditorium.com/shows",
 "source": "https://www.millerauditorium.com/shows",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1686,7 +2096,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/jewel-an-evening-with-jewel-new-buffalo-michigan-06-04-2027/event/040065818D642B28",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1701,7 +2111,7 @@
 "campus": null,
 "url": "https://www.ticketmaster.com/los-lonely-boys-new-buffalo-michigan-06-11-2027/event/0400656ABC8B93D4",
 "source": "https://fourwindscasino.com/newbuffalo/entertainment/event-calendar/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": []
 },
 {
@@ -1716,7 +2126,7 @@
 "campus": "University of Notre Dame",
 "url": "https://events.nd.edu/events/2027/10/02/bon-jovi-concert/",
 "source": "https://events.nd.edu/events/calendar/performing-arts/",
-"read": "2026-12-09",
+"read": "2026-12-10",
 "tags": [
 "music"
 ]
