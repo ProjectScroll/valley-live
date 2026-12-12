@@ -26,46 +26,8 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7173063a36@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261210T100000
-DURATION:PT2H
-SUMMARY:Study Break
-LOCATION:University of Notre Dame\, Notre Dame
-URL:https://events.nd.edu/events/2026/12/10/study-break-1/
-DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
- /events.nd.edu/events/2026/12/10/study-break-1/\nMore nights out in the v
- alley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:c7110eeb84@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261210T183000
-DURATION:PT2H
-SUMMARY:Film: Santa Claus (Santa Claus vs. The Devil) (1959)
-LOCATION:University of Notre Dame\, Notre Dame
-URL:https://events.nd.edu/events/2026/12/10/santa-claus-santa-claus-vs-the
- -devil-1959/
-DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
- /events.nd.edu/events/2026/12/10/santa-claus-santa-claus-vs-the-devil-195
- 9/\nMore nights out in the valley: https://projectscroll.com/scroll-bar/?
- p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:1aaae0642f@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261210T213000
-DURATION:PT2H
-SUMMARY:Film: The Harder They Come (1972)
-LOCATION:University of Notre Dame\, Notre Dame
-URL:https://events.nd.edu/events/2026/12/10/the-harder-they-come-1972/
-DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
- /events.nd.edu/events/2026/12/10/the-harder-they-come-1972/\nMore nights 
- out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:3ec53ec693@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Blood Beat (1982)
@@ -77,35 +39,8 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
  ut in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:00f1e003df@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:UPTOWN: A Very Soulful Christmas
-LOCATION:Miller Auditorium\, Kalamazoo
-URL:https://www.millerauditorium.com/shows
-DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
- llerauditorium.com/shows\nMore nights out in the valley: https://projects
- croll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:2f58d9b3b1@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261211T193000
-DURATION:PT2H
-SUMMARY:Premier Arts: Joseph and the Amazing Technicolor Dreamcoat
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/premier-arts-joseph-and-the-amazing-techni
- color-dreamcoat-2026-12-11/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-
- 2026-12-11/\nMore nights out in the valley: https://projectscroll.com/scr
- oll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:ad3195f88e@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261211T214000
 DURATION:PT2H
 SUMMARY:Film: Blood Beat (1982)
@@ -117,7 +52,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:8d56ddec3d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The Magic Flute (Mozart)
@@ -130,7 +65,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:c79526d51b@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:The Nutcracker
@@ -143,7 +78,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:dd355e649b@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Edward Scissorhands (1990)
@@ -156,7 +91,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:6e4173130f@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Cirque Musica Holiday Wonderland
@@ -170,7 +105,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:643c3abb44@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261212T130000
 DURATION:PT2H
 SUMMARY:Artful Storytime
@@ -182,7 +117,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:822af355e0@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261212T140000
 DURATION:PT2H
 SUMMARY:Southold Dance Theater Presents: The Nutcracker
@@ -195,24 +130,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
  com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:884de20331@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261212T140000
-DURATION:PT2H
-SUMMARY:Premier Arts: Joseph and the Amazing Technicolor Dreamcoat - All Y
- outh Production
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/premier-arts-joseph-and-the-amazing-techni
- color-dreamcoat-all-youth-production/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-
- all-youth-production/\nMore nights out in the valley: https://projectscro
- ll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:94b0e7d9eb@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261212T140000
 DURATION:PT2H
 SUMMARY:Art on the Aux with DJ PB
@@ -224,7 +143,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:65bd723ffe@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261212T193000
 DURATION:PT2H
 SUMMARY:Performing Arts Series: The Steel Wheels
@@ -236,7 +155,7 @@ DESCRIPTION:Listed by Goshen College. Times and tickets: https://www.goshe
 END:VEVENT
 BEGIN:VEVENT
 UID:f8f4015031@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Polar Express (2004)
@@ -249,7 +168,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:b7d6cc79f3@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:The Store (1983)
@@ -261,20 +180,8 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
  t in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:e33f210a89@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Grinch Brunch
-LOCATION:Silver Harbor Brewing Company\, St. Joseph
-URL:https://silverharborbrewing.com/event/grinch-brunch/
-DESCRIPTION:Listed by Silver Harbor Brewing Company. Times and tickets: ht
- tps://silverharborbrewing.com/event/grinch-brunch/\nMore nights out in th
- e valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:4cf53d0be6@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261213T130000
 DURATION:PT2H
 SUMMARY:Film: The Polar Express (2004)
@@ -286,7 +193,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:11b91203fa@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261213T140000
 DURATION:PT2H
 SUMMARY:Southold Dance Theater Presents: The Nutcracker
@@ -299,23 +206,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
  m/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:03bbfe8e3c@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261213T140000
-DURATION:PT2H
-SUMMARY:Premier Arts: Joseph and the Amazing Technicolor Dreamcoat
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/premier-arts-joseph-and-the-amazing-techni
- color-dreamcoat-2026-12-13/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/premier-arts-joseph-and-the-amazing-technicolor-dreamcoat-
- 2026-12-13/\nMore nights out in the valley: https://projectscroll.com/scr
- oll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:8f534445c2@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261213T150000
 DURATION:PT2H
 SUMMARY:Lake Michigan Youth Orchestra
@@ -327,8 +219,8 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:c0981affb1@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261214T183000
+DTSTAMP:20261212T022752Z
+DTSTART;TZID=America/Detroit:20261214T190000
 DURATION:PT2H
 SUMMARY:RMES Instrumental Christmas Concert
 LOCATION:Howard Performing Arts Center\, Berrien Springs
@@ -339,7 +231,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:dba89373be@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Festival of Congregational Song
@@ -354,7 +246,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:0494bb0bcb@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261215T183000
 DURATION:PT2H
 SUMMARY:RMES Vocal Christmas Concert
@@ -365,37 +257,8 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
  : https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:8a53e6be71@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261216T110000
-DURATION:PT2H
-SUMMARY:Lunchtime Live with Celia Weiss – Kimball Organ Concert
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/lunchtime-live-with-celia-weiss-kimball-or
- gan-concert-2026/2026-12-16/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/lunchtime-live-with-celia-weiss-kimball-organ-concert-2026
- /2026-12-16/\nMore nights out in the valley: https://projectscroll.com/sc
- roll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:ec5707cb48@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261216T121500
-DURATION:PT2H
-SUMMARY:Behind the Curtain: A Guided Theatre Tour
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/behind-the-curtain-a-guided-theatre-tour/2
- 026-12-16/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/behind-the-curtain-a-guided-theatre-tour/2026-12-16/\nMore
-  nights out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:f7134deace@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261216T193000
 DURATION:PT2H
 SUMMARY:The Prophecy Show: The Music of the Trans-Siberian Orchestra
@@ -409,7 +272,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:dcded73c5d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261219T193000
 DURATION:PT2H
 SUMMARY:Everwise presents Holiday Pops with the South Bend Symphony
@@ -423,7 +286,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:f110fbcc67@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261220T143000
 DURATION:PT2H
 SUMMARY:Everwise presents Holiday Pops with the South Bend Symphony
@@ -436,46 +299,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
  com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:3c885c02c0@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20261220T150000
-DURATION:PT2H
-SUMMARY:The Lerner Loves You: Miracle on 34th Street
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/the-lerner-loves-you-miracle-on-34th-stree
- t/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/the-lerner-loves-you-miracle-on-34th-street/\nMore nights 
- out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:b19f74e669@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:Christmas Trivia Night
-LOCATION:Silver Harbor Brewing Company\, St. Joseph
-URL:https://silverharborbrewing.com/event/christmas-trivia-night/
-DESCRIPTION:Listed by Silver Harbor Brewing Company. Times and tickets: ht
- tps://silverharborbrewing.com/event/christmas-trivia-night/\nMore nights 
- out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:13ea02d3ed@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:Sunday Brunch
-LOCATION:Silver Harbor Brewing Company\, St. Joseph
-URL:https://silverharborbrewing.com/event/sunday-brunch/
-DESCRIPTION:Listed by Silver Harbor Brewing Company. Times and tickets: ht
- tps://silverharborbrewing.com/event/sunday-brunch/\nMore nights out in th
- e valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:2026c81b88@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20261231T170000
 DURATION:PT2H
 SUMMARY:NYE Prix Fixe Dinner
@@ -487,7 +312,7 @@ DESCRIPTION:Listed by Journeyman Distillery. Times and tickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:8ab06047e2@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Musician Voices: Baroque Reflections
@@ -502,7 +327,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:4a31835c5d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Turrell O’Neal and the OFC Experience
@@ -516,21 +341,8 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
  ar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:479e6fed4e@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270116T190000
-DURATION:PT2H
-SUMMARY:2027 C.O.E. Award Show
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/2027-coe-award-show/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/2027-coe-award-show/\nMore nights out in the valley: https
- ://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:25b6f475dc@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270116T193000
 DURATION:PT2H
 SUMMARY:Turrell O’Neal and the OFC Experience
@@ -543,21 +355,8 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
  d
 END:VEVENT
 BEGIN:VEVENT
-UID:6615f4abfe@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270117T150000
-DURATION:PT2H
-SUMMARY:Big Jam 2027: Talent Showcase - MLK Edition
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/big-jam-2027-talent-showcase-mlk-edition/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/big-jam-2027-talent-showcase-mlk-edition/\nMore nights out
-  in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:54319a219a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Actors From The London Stage presents King Lear
@@ -572,7 +371,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:57dee5cec6@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270120T193000
 DURATION:PT2H
 SUMMARY:Actors From The London Stage presents King Lear
@@ -586,7 +385,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b607f8b4b@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270121T193000
 DURATION:PT2H
 SUMMARY:Umphrey’s McGee
@@ -598,7 +397,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:e09381b5b3@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270121T193000
 DURATION:PT2H
 SUMMARY:Actors From The London Stage presents King Lear
@@ -612,7 +411,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:d545eca8f7@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270122T193000
 DURATION:PT2H
 SUMMARY:Actors From The London Stage presents King Lear
@@ -626,7 +425,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:84c0225c0a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:La Fanciulla del West (Puccini)
@@ -641,7 +440,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:8a62b17af3@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:UZIMA! Drum and Dance Company
@@ -655,7 +454,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:4902674dfe@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270123T130000
 DURATION:PT2H
 SUMMARY:Fishchoff Chamber Music Academy Performance
@@ -669,7 +468,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccb1ce1c71@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270123T180000
 DURATION:PT2H
 SUMMARY:Burns Night
@@ -681,7 +480,7 @@ DESCRIPTION:Listed by Journeyman Distillery. Times and tickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:dbbeaae637@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270123T193000
 DURATION:PT2H
 SUMMARY:UZIMA! Drum and Dance Company
@@ -693,7 +492,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c60bd6bbd@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Thomas Ospital\, Concert Organist
@@ -708,7 +507,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:b3fbeecbe9@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270124T160000
 DURATION:PT2H
 SUMMARY:Sunday Music Series: Ketevan Badridze
@@ -720,7 +519,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:92f2d6edca@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270124T200000
 DURATION:PT2H
 SUMMARY:Thomas Ospital\, Concert Organist
@@ -733,7 +532,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:eb26f22347@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:A BEAUTIFUL NOISE: THE NEIL DIAMOND MUSICAL
@@ -745,7 +544,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd91ff9cb@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:Mike Mattison & Trash Magic
@@ -758,7 +557,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:56e40694a4@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270127T193000
 DURATION:PT2H
 SUMMARY:Concert by Mike Mattison & Trash Magic
@@ -770,7 +569,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:0966c6c99d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:38th Annual Notre Dame Student Film Festival
@@ -785,7 +584,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:3fa8ed144a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:That Arena Rock Show
@@ -799,7 +598,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:e623014f99@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270130T193000
 DURATION:PT2H
 SUMMARY:Brahm’s Symphony No. 4
@@ -811,7 +610,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:0e3695eaa5@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Pacifica Quartet
@@ -824,7 +623,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:d95d3617dc@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270131T160000
 DURATION:PT2H
 SUMMARY:Concert by the Pacifica Quartet
@@ -835,21 +634,8 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
  e valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:d54d01b566@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270205T190000
-DURATION:PT2H
-SUMMARY:Friends of The Lerner presents: Catapult - Magic Shadows
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/catapult-magic-shadows/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/catapult-magic-shadows/\nMore nights out in the valley: ht
- tps://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:362e3db629@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270205T193000
 DURATION:PT2H
 SUMMARY:A Beautiful Noise: The Neil Diamond Musical (National Broadway Tou
@@ -864,7 +650,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:faf9fc2c3a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Jonathan McReynolds
@@ -877,7 +663,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:de8317999d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Eaglemania The Worlds Greatest Eagles Tribute
@@ -891,7 +677,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:5b56697bcf@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270206T140000
 DURATION:PT2H
 SUMMARY:A Beautiful Noise: The Neil Diamond Musical (National Broadway Tou
@@ -906,7 +692,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:1f2a39dfc7@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270206T193000
 DURATION:PT2H
 SUMMARY:AU Symphony Orchestra Young Artist Concert
@@ -918,7 +704,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:ca38c61406@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270210T190000
 DURATION:PT2H
 SUMMARY:Cirque Alice
@@ -930,7 +716,7 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:36aaa12323@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270211T193000
 DURATION:PT2H
 SUMMARY:AU Wind Symphony Winter Concert and SMC Brass Band
@@ -942,7 +728,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:8181d3b3de@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:2027 Collegiate Jazz Festival
@@ -957,7 +743,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:df239d25fa@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Carmen (Bizet)
@@ -970,7 +756,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:6fb29ab611@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Terri Lyne Carrington: We Insist!
@@ -985,7 +771,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:015f633af1@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Sons of Mystro
@@ -997,7 +783,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:ac077683e3@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Chubby Checker
@@ -1011,7 +797,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:29c23f74c4@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270213T130000
 DURATION:PT2H
 SUMMARY:The Met Opera Live in HD: Carmen (Bizet)
@@ -1025,7 +811,7 @@ DESCRIPTION:Listed by University of Notre Dame. Times and tickets: https:/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7423c6072@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270213T193000
 DURATION:PT2H
 SUMMARY:Hollywood’s Greatest Scores
@@ -1036,21 +822,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
   in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:31c560f938@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270214T160000
-DURATION:PT2H
-SUMMARY:Elkhart County Symphony - Verdi Requiem
-LOCATION:Sauder Concert Hall\, 1700 S Main St\, Goshen\, IN\, 46526\, Unit
- ed States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/elkhart-county-symphony-verdi-requiem/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/elkhart-county-symphony-verdi-requiem/\nMore nights out in
-  the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:c6cf58efb7@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:The Book of Will
@@ -1063,7 +836,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:643cbe9800@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Holst’s The Planets
@@ -1074,21 +847,8 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:2582cca8d5@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270220T193000
-DURATION:PT2H
-SUMMARY:Coppélia at The Lerner Theatre
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/coppelia-at-the-lerner-theatre-2026/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/coppelia-at-the-lerner-theatre-2026/\nMore nights out in t
- he valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:076d116436@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270220T193000
 DURATION:PT2H
 SUMMARY:University Choirs Winter Concert
@@ -1100,7 +860,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:e8870e9b20@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:Awadagin Pratt\, piano
@@ -1113,7 +873,7 @@ DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
 END:VEVENT
 BEGIN:VEVENT
 UID:a401af9f9e@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270225
 DTEND;VALUE=DATE:20270226
 SUMMARY:Sonic Live in Concert
@@ -1125,7 +885,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:d38fdce633@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270227T193000
 DURATION:PT2H
 SUMMARY:Pictures at an Exhibition
@@ -1136,21 +896,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
  in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:7ce1cddc43@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:Hans Davidsson\, organ
-LOCATION:Reyes Organ and Choral Hall\, DeBartolo Performing Arts Center\, 
- Notre Dame
-URL:https://performingarts.nd.edu/event/19671/hans-davidsson-organ
-DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
-  https://performingarts.nd.edu/event/19671/hans-davidsson-organ\nMore nig
- hts out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:6fdea24083@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270304T190000
 DURATION:PT2H
 SUMMARY:Department of Music Showcase Concert
@@ -1162,7 +909,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:4af129870c@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:LEGALLY BLONDE —THE MUSICAL
@@ -1174,7 +921,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:6224f1b67b@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270305T193000
 DURATION:PT2H
 SUMMARY:Andrews University Wind Symphony Vespers Concert
@@ -1186,7 +933,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:fc7cad4b1f@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270306T160000
 DURATION:PT2H
 SUMMARY:DOM Music Festival Finale Concert
@@ -1198,7 +945,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:1f4640b326@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270306T190000
 DURATION:PT2H
 SUMMARY:The Curious Life of Edgar Allan Poe
@@ -1209,37 +956,8 @@ DESCRIPTION:Listed by Morris Performing Arts Center. Times and tickets: ht
  ights out in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:5fdddeb75e@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20270307
-DTEND;VALUE=DATE:20270308
-SUMMARY:Handel’s Messiah: From Passion to Resurrection
-LOCATION:Leighton Concert Hall\, DeBartolo Performing Arts Center\, Notre 
- Dame
-URL:https://performingarts.nd.edu/event/19581/handels-messiah-from-passion
- -to-resurrection
-DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
-  https://performingarts.nd.edu/event/19581/handels-messiah-from-passion-t
- o-resurrection\nMore nights out in the valley: https://projectscroll.com/
- scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:2124155e93@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270307T150000
-DURATION:PT2H
-SUMMARY:Elkhart Municipal Band presents: E Pluribus Unum
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/elkhart-municipal-band-presents-e-pluribus
- -unum/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/elkhart-municipal-band-presents-e-pluribus-unum/\nMore nig
- hts out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:b4be66a2d4@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270307T160000
 DURATION:PT2H
 SUMMARY:Sunday Music Series: Andrews University Composers
@@ -1250,21 +968,8 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
  : https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:92d5cb86f2@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:Symphony Ever After
-LOCATION:Leighton Concert Hall\, DeBartolo Performing Arts Center\, Notre 
- Dame
-URL:https://performingarts.nd.edu/event/19587/symphony-ever-after
-DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
-  https://performingarts.nd.edu/event/19587/symphony-ever-after\nMore nigh
- ts out in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:4e76ac1e95@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:YAMATO The Drummers of Japan
@@ -1275,51 +980,8 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:88ab02e000@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270314T160000
-DURATION:PT2H
-SUMMARY:Elkhart County Symphony - Cinematic Symphony
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/elkhart-county-symphony-cinematic-symphony
- /
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/elkhart-county-symphony-cinematic-symphony/\nMore nights o
- ut in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:734f4baeee@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270317T190000
-DURATION:PT2H
-SUMMARY:South Bend Youth Symphony Orchestras presents: The Lord of the Rin
- gs - The Fellowship of the Ring
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/south-bend-youth-symphony-orchestras-prese
- nts-lord-of-the-rings-symphony/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/south-bend-youth-symphony-orchestras-presents-lord-of-the-
- rings-symphony/\nMore nights out in the valley: https://projectscroll.com
- /scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
-UID:17d5dc9932@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
-SUMMARY:Lying Flat 2.0
-LOCATION:Philbin Studio Theatre\, DeBartolo Performing Arts Center\, Notre
-  Dame
-URL:https://performingarts.nd.edu/event/19983/lying-flat-20
-DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
-  https://performingarts.nd.edu/event/19983/lying-flat-20\nMore nights out
-  in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:35a91b883a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:St. Matthew Passion
@@ -1331,7 +993,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:ba7325f23d@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Skid Row
@@ -1345,7 +1007,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:079499490e@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
 SUMMARY:THE BOOK OF MORMON
@@ -1356,23 +1018,8 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:4308ce1269@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270326T200000
-DURATION:PT2H
-SUMMARY:Friends of The Lerner presents: Broadway's Rock Of Ages Band
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/friends-of-the-lerner-presents-broadways-r
- ock-of-ages-band/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/friends-of-the-lerner-presents-broadways-rock-of-ages-band
- /\nMore nights out in the valley: https://projectscroll.com/scroll-bar/?p
- =feed
-END:VEVENT
-BEGIN:VEVENT
 UID:04f205810a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:The Rock Orchestra by Candlelight
@@ -1384,7 +1031,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:8907762120@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:Jefferson Starship And John Waite
@@ -1398,7 +1045,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:7236b00656@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Star Wars: A New Hope in Concert
@@ -1410,7 +1057,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:32559e0d23@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Gin Blossoms
@@ -1424,7 +1071,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:a6466b6e5a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270403T203000
 DURATION:PT2H
 SUMMARY:Andrews University Choirs Spring Concert
@@ -1436,7 +1083,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:a2e5327e26@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270404T190000
 DURATION:PT2H
 SUMMARY:Howard Center Presents: Altino Brothers
@@ -1448,7 +1095,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:335eb617a5@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
 SUMMARY:The Ukulele Orchestra of Great Britain
@@ -1460,7 +1107,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:be69708f64@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270409
 DTEND;VALUE=DATE:20270410
 SUMMARY:Magical Mystery Doors
@@ -1473,21 +1120,8 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
  oll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:bfa7f184f6@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270409T190000
-DURATION:PT2H
-SUMMARY:Amber Autry: Happy Holler Tour
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/amber-autry-happy-holler-tour/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/amber-autry-happy-holler-tour/\nMore nights out in the val
- ley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:4a27ed8df6@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:Spring Gala
@@ -1499,7 +1133,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:db2714acf9@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270410T100000
 DURATION:PT2H
 SUMMARY:Spring Artisan Market
@@ -1511,7 +1145,7 @@ DESCRIPTION:Listed by Journeyman Distillery. Times and tickets: https://ww
 END:VEVENT
 BEGIN:VEVENT
 UID:9bcf7eaf81@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270410T183000
 DURATION:PT2H
 SUMMARY:Music & Worship Conference Concert
@@ -1523,7 +1157,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:09b0115579@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270411T160000
 DURATION:PT2H
 SUMMARY:Sunday Music Series: Jason Gresl & Lara Turner
@@ -1535,7 +1169,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:5f84d85a30@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270417T203000
 DURATION:PT2H
 SUMMARY:AU Symphony Orchestra & WAUS Thank You Concert
@@ -1546,23 +1180,8 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
  : https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:835f5cb49f@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270418T150000
-DURATION:PT2H
-SUMMARY:Elkhart Municipal Band presents: Songs of Grace and Glory
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/elkhart-municipal-band-presents-songs-of-g
- race-and-glory/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/elkhart-municipal-band-presents-songs-of-grace-and-glory/\
- nMore nights out in the valley: https://projectscroll.com/scroll-bar/?p=f
- eed
-END:VEVENT
-BEGIN:VEVENT
 UID:376f37c2b9@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20270418T160000
 DURATION:PT2H
 SUMMARY:Andrews University Wind Symphony Spring Concert
@@ -1574,7 +1193,7 @@ DESCRIPTION:Listed by Howard Performing Arts Center. Times and tickets: ht
 END:VEVENT
 BEGIN:VEVENT
 UID:e1cb69f4ef@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:Beethoven & Dvořák
@@ -1586,7 +1205,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:07349ded7c@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:SHUCKED
@@ -1597,21 +1216,21 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:62c787e634@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270428T193000
-DURATION:PT2H
-SUMMARY:Friends of The Lerner presents: The Amy Winehouse Band
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/the-amy-winehouse-band/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/the-amy-winehouse-band/\nMore nights out in the valley: ht
- tps://projectscroll.com/scroll-bar/?p=feed
+UID:d9f8b5973c@valley-live.projectscroll.com
+DTSTAMP:20261212T022752Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Tosca (Puccini)
+LOCATION:Browning Cinema Reserved\, DeBartolo Performing Arts Center\, Not
+ re Dame
+URL:https://performingarts.nd.edu/event/19741/tosca-puccini
+DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
+  https://performingarts.nd.edu/event/19741/tosca-puccini\nMore nights out
+  in the valley: https://projectscroll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
 UID:b94cdf573a@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270512
 SUMMARY:HADESTOWN
@@ -1623,7 +1242,7 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
 END:VEVENT
 BEGIN:VEVENT
 UID:b4bff34072@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270514
 DTEND;VALUE=DATE:20270515
 SUMMARY:Swan Lake by International Ballet Stars
@@ -1634,21 +1253,8 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
-UID:f8268db0b6@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
-DTSTART;TZID=America/Detroit:20270516T160000
-DURATION:PT2H
-SUMMARY:Elkhart County Symphony - Planetary Finale
-LOCATION:The Lerner Theatre\, 410 South Main Street\, Elkhart\, IN\, 46516
- \, United States\, The Lerner Theatre\, Elkhart
-URL:https://thelerner.com/event/elkhart-county-symphony-planetary-finale/
-DESCRIPTION:Listed by The Lerner Theatre. Times and tickets: https://thele
- rner.com/event/elkhart-county-symphony-planetary-finale/\nMore nights out
-  in the valley: https://projectscroll.com/scroll-bar/?p=feed
-END:VEVENT
-BEGIN:VEVENT
 UID:6ebfa31ae3@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270518
 DTEND;VALUE=DATE:20270519
 SUMMARY:THE WIZ
@@ -1659,8 +1265,23 @@ DESCRIPTION:Listed by Miller Auditorium. Times and tickets: https://www.mi
  croll.com/scroll-bar/?p=feed
 END:VEVENT
 BEGIN:VEVENT
+UID:d020f056a9@valley-live.projectscroll.com
+DTSTAMP:20261212T022752Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:What Do You Do With a Problem?
+LOCATION:Patricia George Decio Theatre\, DeBartolo Performing Arts Center\
+ , Notre Dame
+URL:https://performingarts.nd.edu/event/19704/what-do-you-do-with-a-proble
+ m
+DESCRIPTION:Listed by DeBartolo Performing Arts Center. Times and tickets:
+  https://performingarts.nd.edu/event/19704/what-do-you-do-with-a-problem\
+ nMore nights out in the valley: https://projectscroll.com/scroll-bar/?p=f
+ eed
+END:VEVENT
+BEGIN:VEVENT
 UID:601de56eaa@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270604
 DTEND;VALUE=DATE:20270605
 SUMMARY:Jewel An Evening With Jewel
@@ -1674,7 +1295,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:b1c9aa1416@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;VALUE=DATE:20270611
 DTEND;VALUE=DATE:20270612
 SUMMARY:Los Lonely Boys
@@ -1688,7 +1309,7 @@ DESCRIPTION:Listed by Four Winds. Times and tickets: https://www.ticketmas
 END:VEVENT
 BEGIN:VEVENT
 UID:7400687b43@valley-live.projectscroll.com
-DTSTAMP:20261211T023628Z
+DTSTAMP:20261212T022752Z
 DTSTART;TZID=America/Detroit:20271002T183000
 DURATION:PT2H
 SUMMARY:Bon Jovi Concert
