@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T23:52Z",
+"updated": "2026-12-15T07:45Z",
 "source": "OpenStreetMap contributors (ODbL), amenity=cinema",
 "cinemas": [
 {
@@ -77,7 +77,7 @@
 "town": "Three Oaks",
 "address": "6 North Elm Street",
 "zip": "49128",
-"url": "",
+"url": "https://vickerstheatre.com",
 "drive_in": false,
 "brand": "",
 "screens": "1"
@@ -87,7 +87,7 @@
 "name": "Wonderland Cinema",
 "ll": [
 41.83206,
--86.25912
+-86.25914
 ],
 "county": "Berrien",
 "town": "Niles",
@@ -315,8 +315,8 @@
 ],
 "county": "LaPorte",
 "town": "",
-"address": "",
-"zip": "",
+"address": "100 Meijer Drive",
+"zip": "46360",
 "url": "https://www.amctheatres.com/movie-theatres/gary/amc-classic-michigan-city-14",
 "drive_in": false,
 "brand": "AMC",
