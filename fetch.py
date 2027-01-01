@@ -214,6 +214,10 @@ def ics(items, name, path, desc):
 def main(SRC='sources.json', OUT='nights.json', KEY='nights', STAT='status.json'):
     S = json.load(open(SRC))['sources']
     nights, status, seen = [], {}, set()
+    # last night's list: a source that had shows ahead and now reads empty keeps them (31 Dec 2026: the Lerner's calendar
+    # came back empty for one night and all 16 of its shows vanished, logged as 'ok')
+    try: PREV = json.load(open(OUT))[KEY]
+    except Exception: PREV = []
     for s in S:
         try:
             if '__TEAMID__' in s['url']:   # the club's number in MLB's own list, looked up by its name
@@ -247,6 +251,14 @@ def main(SRC='sources.json', OUT='nights.json', KEY='nights', STAT='status.json'
                                'town': s['town'], 'kind': s['kind'], 'campus': s.get('campus'), 'url': g['url'],
                                'source': s['url'], 'read': TODAY.isoformat(), 'tags': (lambda T: T + (['film'] if 'film' not in T and re.search(r'(?i)cinema|movie|film', (g.get('place') or '') + ' ' + (s.get('kind') or '')) else []))(tags(g['title'])) if s['kind'] != 'sports' else [],   # a show in a cinema is a film **flags(g),
                                **({'tickets': s['tickets']} if s.get('tickets') else {}), **({'home': g['home'], 'team': s.get('team'), 'sport': s.get('sport')} if 'home' in g and g['home'] is not None else {})})
+            if not got:
+                back = [n for n in PREV if n.get('source') == s['url'] and n['start'][:10] >= TODAY.isoformat()]
+                if back:
+                    for n in back:
+                        key = (s.get('name'), n['start'][:10], re.sub(r'\W+', '', n['title'].lower())[:40])
+                        if key not in seen: seen.add(key); nights.append(n)
+                    status[s['id']] = {'ok': False, 'error': f'read empty; kept {len(back)} from the last good read', 'found': 0, 'kept': len(back), 'read': NOW.isoformat(timespec='minutes')}
+                    continue
             status[s['id']] = {'ok': True, 'found': len(got), 'kept': kept, 'read': NOW.isoformat(timespec='minutes')}
         except Exception as e:
             status[s['id']] = {'ok': False, 'error': str(e)[:200], 'read': NOW.isoformat(timespec='minutes')}
